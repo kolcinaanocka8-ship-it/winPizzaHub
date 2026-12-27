@@ -5,5 +5,5 @@
 
 ![Пицца1](winPizzaHub/Resources/pizza01.jpg)
 
-[Мой аккаунт](https://github.com/kolcinaanocka8-ship-it/)
-Доработка
+[Мой аккаунт](https://github.com/kolcinaanocka8-ship-it/) Доработка
+
